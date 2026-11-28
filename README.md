@@ -1,73 +1,50 @@
-# Shubhangi's Rule-Based Chatbot
+# Tic-Tac-Toe AI (Minimax)
 
-**CodSoft AI Internship — Task 1**
+**CodSoft AI Internship — Task 2**
 
-## 1. Project overview
-This is a beginner-friendly, rule-based chatbot written in Python. It accepts a message from the user, checks it against predefined rules, and returns an appropriate response.
+## Project overview
+This is a terminal-based Tic-Tac-Toe game. The player uses **X** and the computer uses **O**. The computer chooses its moves using the **Minimax algorithm**, which searches possible future moves and selects an optimal move.
 
-## 2. Objectives
-- Understand basic chatbot conversation flow.
-- Accept user input.
-- Match messages using conditional statements.
-- Provide appropriate responses and a graceful exit.
-
-## 3. Technologies
+## Requirements
 - Python 3
-- Built-in Python functions: `input()`, `print()`, `strip()`, and `lower()`
-- Conditional statements (`if`, `elif`, `else`)
-- A `while` loop
+- No external libraries are required
 
-No external libraries are required.
-
-## 4. How to run
-1. Install Python 3.
-2. Open a terminal in this project folder.
+## How to run
+1. Download or clone this project.
+2. Open a terminal in the project folder.
 3. Run:
 
-   ```bash
-   python chatbot.py
-   ```
-
-   On some systems, use `python3 chatbot.py`.
-
-## 5. Example conversation
-
-```text
-WELCOME TO SHUBHANGI'S CHATBOT
-Type 'help' to see what I can do.
-Type 'bye' to end the conversation.
-
-You: hello
-Bot: Hello! How can I help you today?
-You: what is your name
-Bot: I'm Shubhangi's Chatbot, a simple rule-based assistant.
-You: help
-Bot: I can greet you, tell you my name, answer how I am, and end our conversation.
-You: bye
-Bot: Goodbye! Have a lovely day!
+```bash
+python tic_tac_toe_ai.py
 ```
 
-## 6. Supported messages
+On some systems, use `python3` instead of `python`.
 
-| User message | Chatbot behavior |
-|---|---|
-| hello / hi / hey | Greeting |
-| what is your name / who are you | Introduces itself |
-| how are you | Gives a status response |
-| help / what can you do | Lists capabilities |
-| thanks / thank you | Acknowledges thanks |
-| bye / goodbye / exit / quit | Ends the conversation |
-| Any other message | Gives a fallback response |
+## How to play
+- You are X; the AI is O.
+- Enter a number from 1 to 9 to choose a square.
+- The board positions are:
 
-## 7. Testing checklist
-- [ ] `hello` returns a greeting.
-- [ ] `HI` also returns a greeting (case-insensitive).
-- [ ] `help` describes the chatbot's capabilities.
-- [ ] An unsupported message returns the fallback response.
-- [ ] `bye` ends the conversation.
+```text
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
+```
 
-## 8. Limitations and future improvements
-This is a rule-based chatbot, not a generative AI model. It only recognizes the messages listed in its rules. Future improvements could include more patterns, a graphical interface, natural-language processing, or an AI model.
+## Algorithm
+Minimax recursively explores available moves:
+- The AI (O) tries to maximize the score.
+- The human (X) is assumed to minimize the score.
+- AI win = +1, human win = -1, draw = 0.
 
-## 9. Internship submission note
-Before submitting, run the project on your laptop, capture genuine screenshots of the working program, and record a short demonstration. Review the internship instructions and submission form for any additional requirements.
+Because the game has a small number of possible states, Minimax can search the game tree without needing an external AI library.
+
+## Files
+- `tic_tac_toe_ai.py` — game and Minimax implementation
+- `test_tic_tac_toe_ai.py` — basic automated checks
+- `DEMO_VIDEO_SCRIPT.md` — suggested explanation for a short project video
+
+## Limitations and possible improvements
+This is a simple command-line version. It could be extended with a graphical interface, difficulty levels, or Alpha-Beta pruning.

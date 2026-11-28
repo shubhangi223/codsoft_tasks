@@ -1,15 +1,10 @@
-# Demo video script — Shubhangi's Rule-Based Chatbot
+# Demo video script (about 60–90 seconds)
 
-**Suggested length:** 60–90 seconds
+1. **Introduction:** “Hello, this is my CodSoft AI Internship Task 2, Tic-Tac-Toe AI.”
+2. **Explain the idea:** “The player uses X and the computer uses O. The computer uses the Minimax algorithm to evaluate possible moves and choose an optimal one.”
+3. **Show the code:** Briefly point out `get_winner()`, `minimax()`, and `best_ai_move()`.
+4. **Run the game:** Start `tic_tac_toe_ai.py`, make a few moves, and show the AI responding.
+5. **Explain the result:** “Minimax considers future game states. It tries to maximize the AI score while assuming the human chooses moves that minimize that score.”
+6. **Close:** “Thank you.”
 
-1. Start by showing the project folder and `chatbot.py`.
-2. Say: "Hello, my name is Shubhangi. This is my CodSoft AI Internship Task 1, a rule-based chatbot built using Python."
-3. Run the program.
-4. Type `hello` and show the greeting.
-5. Type `what is your name` and show the introduction.
-6. Type `help` and show the list of supported actions.
-7. Type an unsupported message and show the fallback response.
-8. Type `bye` and show that the chatbot exits.
-9. Say: "This project uses Python input and output, conditional statements, string handling, and a while loop. Thank you."
-
-**Recording tip:** Record your screen while the program runs. Use your own voice or narration if comfortable. Do not claim it uses machine learning or generative AI; it is a rule-based chatbot.
+Before recording, run the program and tests on your laptop. Record your actual working program; do not present an untested run as completed.
