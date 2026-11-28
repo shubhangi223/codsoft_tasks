@@ -1,40 +1,73 @@
-# Movie Recommendation System
+# Shubhangi's Rule-Based Chatbot
 
-**CodSoft AI Internship — Recommendation System task**
+**CodSoft AI Internship — Task 1**
 
-## Overview
-This beginner-friendly program recommends movies based on genres the user likes. It uses **content-based filtering**: it compares the user's preferred genres with each movie's genres and ranks movies by similarity.
+## 1. Project overview
+This is a beginner-friendly, rule-based chatbot written in Python. It accepts a message from the user, checks it against predefined rules, and returns an appropriate response.
 
-## Requirements
+## 2. Objectives
+- Understand basic chatbot conversation flow.
+- Accept user input.
+- Match messages using conditional statements.
+- Provide appropriate responses and a graceful exit.
+
+## 3. Technologies
 - Python 3
-- No external libraries required
+- Built-in Python functions: `input()`, `print()`, `strip()`, and `lower()`
+- Conditional statements (`if`, `elif`, `else`)
+- A `while` loop
 
-## Run
-Open a terminal in this folder and run:
+No external libraries are required.
 
-```bash
-python recommendation_system.py
-```
+## 4. How to run
+1. Install Python 3.
+2. Open a terminal in this project folder.
+3. Run:
 
-Enter genres separated by commas, for example:
+   ```bash
+   python chatbot.py
+   ```
+
+   On some systems, use `python3 chatbot.py`.
+
+## 5. Example conversation
 
 ```text
-action, sci-fi
+WELCOME TO SHUBHANGI'S CHATBOT
+Type 'help' to see what I can do.
+Type 'bye' to end the conversation.
+
+You: hello
+Bot: Hello! How can I help you today?
+You: what is your name
+Bot: I'm Shubhangi's Chatbot, a simple rule-based assistant.
+You: help
+Bot: I can greet you, tell you my name, answer how I am, and end our conversation.
+You: bye
+Bot: Goodbye! Have a lovely day!
 ```
 
-## How it works
-1. Each movie is represented by a set of genres.
-2. The program converts the user's preferences into a set.
-3. It calculates Jaccard similarity:
+## 6. Supported messages
 
-`similarity = number of shared genres / number of genres in either set`
+| User message | Chatbot behavior |
+|---|---|
+| hello / hi / hey | Greeting |
+| what is your name / who are you | Introduces itself |
+| how are you | Gives a status response |
+| help / what can you do | Lists capabilities |
+| thanks / thank you | Acknowledges thanks |
+| bye / goodbye / exit / quit | Ends the conversation |
+| Any other message | Gives a fallback response |
 
-4. Movies with a higher score are shown first.
+## 7. Testing checklist
+- [ ] `hello` returns a greeting.
+- [ ] `HI` also returns a greeting (case-insensitive).
+- [ ] `help` describes the chatbot's capabilities.
+- [ ] An unsupported message returns the fallback response.
+- [ ] `bye` ends the conversation.
 
-## Project files
-- `recommendation_system.py` — recommendation program
-- `test_recommendation_system.py` — automated tests
-- `DEMO_VIDEO_SCRIPT.md` — suggested demo narration
+## 8. Limitations and future improvements
+This is a rule-based chatbot, not a generative AI model. It only recognizes the messages listed in its rules. Future improvements could include more patterns, a graphical interface, natural-language processing, or an AI model.
 
-## Limitations and future improvements
-The sample movie list is small and manually written. A larger real-world catalogue, user ratings, collaborative filtering, and a graphical interface could improve the system.
+## 9. Internship submission note
+Before submitting, run the project on your laptop, capture genuine screenshots of the working program, and record a short demonstration. Review the internship instructions and submission form for any additional requirements.
